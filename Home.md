@@ -1,5 +1,5 @@
 Welcome to the documentation wiki!
 
-We'll use this space to gather tips and tricks which, eventually, should trickle into the documentation.
+We'd like to put a list here with good installation tutorials. Add your links!
 
-* [Nextcloud 10](https://github.com/nextcloud/documentation/wiki/Nextcloud-10)
+* Your link here
